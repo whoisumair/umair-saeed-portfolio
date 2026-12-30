@@ -1,3 +1,5 @@
+![Umair Saeed](thumbnail.svg)
+
 # Umair Saeed — Portfolio
 
 Personal portfolio for **Umair Saeed**, a full-stack developer in Faisalabad, Pakistan, working remotely with React, Node.js, Python, WordPress and SEO.
