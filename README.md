@@ -2,7 +2,7 @@
 
 Personal portfolio for **Umair Saeed**, a full-stack developer in Faisalabad, Pakistan, working remotely with React, Node.js, Python, WordPress and SEO.
 
-- **Live demo (GitHub Pages):** https://whoisumair.github.io/umair-saeed-portfolio/
+- **Live (GitHub Pages):** https://whoisumair.github.io/umair-saeed-portfolio/
 - **Production portfolio:** https://umair-saeed-portfolio.vercel.app/
 - **LinkedIn:** https://www.linkedin.com/in/umair-saeed-974367350/
 - **Live project:** [WagMentor](https://wagmentor.com/) — 39 SEO guides and 3 dog-care tools
@@ -10,7 +10,7 @@ Personal portfolio for **Umair Saeed**, a full-stack developer in Faisalabad, Pa
 ## What is inside
 
 - Hero with a clear offer: websites that turn profile views into enquiries
-- Selected live work with demo and code links
+- Selected live work with live and code links
 - Skills and services sections
 - Fully responsive, no build step, no framework weight
 
